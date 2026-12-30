@@ -24,6 +24,7 @@ import (
 	"github.com/FloatTech/ZeroBot-Plugin/kanban/banner"
 
 	_ "github.com/FloatTech/ZeroBot-Plugin-Dynamic/dyloader"
+	_ "github.com/FloatTech/ZeroBot-Plugin-Dynamic/sqlite3reg" // register sqlite3 for FloatTech/sqlite (#3)
 )
 
 type zbpcfg struct {

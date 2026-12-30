@@ -8,6 +8,7 @@ require (
 	github.com/FloatTech/zbputils v1.6.2-0.20230316111555-2d1ec958de04
 	github.com/sirupsen/logrus v1.9.0
 	github.com/wdvxdr1123/ZeroBot v1.6.11
+	modernc.org/sqlite v1.20.0
 )
 
 require (
@@ -48,7 +49,6 @@ require (
 	modernc.org/mathutil v1.5.0 // indirect
 	modernc.org/memory v1.4.0 // indirect
 	modernc.org/opt v0.1.3 // indirect
-	modernc.org/sqlite v1.20.0 // indirect
 	modernc.org/strutil v1.1.3 // indirect
 	modernc.org/token v1.0.1 // indirect
 )
